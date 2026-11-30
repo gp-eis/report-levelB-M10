@@ -47,8 +47,13 @@ window.GP_DRESSUP_CONFIGS = {
       "the amber headlamp, crystal tread boots, and tunnel explorer vest",
       "all four rewards, including the fossil badge and geode mantle"
     ],
-    "clips": [],
-    "clipHasDialogue": false,
+    "clips": [
+      "assets/month10/dressup/week-1/01-amber-headlamp.mp4",
+      "assets/month10/dressup/week-1/02-crystal-tread-boots.mp4",
+      "assets/month10/dressup/week-1/03-tunnel-explorer-vest.mp4",
+      "assets/month10/dressup/week-1/04-fossil-badge-geode-mantle-take-02.mp4"
+    ],
+    "clipHasDialogue": true,
     "dialogues": [
       "My headlamp lights the way. Boots on next!",
       "Crunch, crunch! My boots are ready. Time for my vest.",
@@ -104,8 +109,13 @@ window.GP_DRESSUP_CONFIGS = {
       "the gold discovery necklace, texture explorer gloves, and discovery apron",
       "all four rewards, including the discovery pinwheel and five-senses badge"
     ],
-    "clips": [],
-    "clipHasDialogue": false,
+    "clips": [
+      "assets/month10/dressup/week-2/01-gold-discovery-necklace.mp4",
+      "assets/month10/dressup/week-2/02-texture-explorer-gloves.mp4",
+      "assets/month10/dressup/week-2/03-discovery-apron.mp4",
+      "assets/month10/dressup/week-2/04-discovery-pinwheel-five-senses-badge.mp4"
+    ],
+    "clipHasDialogue": true,
     "dialogues": [
       "My gold necklace shines! I’ll put on my gloves.",
       "These soft gloves feel fuzzy. Where’s my apron?",
@@ -161,8 +171,13 @@ window.GP_DRESSUP_CONFIGS = {
       "the pigment scarf, cave artist apron, and brush pouch",
       "all four rewards, including the nature sketchbook and artist beret"
     ],
-    "clips": [],
-    "clipHasDialogue": false,
+    "clips": [
+      "assets/month10/dressup/week-3/01-pigment-scarf.mp4",
+      "assets/month10/dressup/week-3/02-cave-artist-apron.mp4",
+      "assets/month10/dressup/week-3/03-brush-pouch.mp4",
+      "assets/month10/dressup/week-3/04-nature-sketchbook-artist-beret.mp4"
+    ],
+    "clipHasDialogue": true,
     "dialogues": [
       "Warm colors! This scarf is ready for my art apron.",
       "These pockets are roomy. My brush pouch can go right here.",
@@ -218,8 +233,13 @@ window.GP_DRESSUP_CONFIGS = {
       "the berry neck warmer, cozy rain boots, and golden raincoat",
       "all four rewards, including the shelter lantern and rainlight shawl"
     ],
-    "clips": [],
-    "clipHasDialogue": false,
+    "clips": [
+      "assets/month10/dressup/week-4/01-berry-neck-warmer.mp4",
+      "assets/month10/dressup/week-4/02-cozy-rain-boots.mp4",
+      "assets/month10/dressup/week-4/03-golden-raincoat.mp4",
+      "assets/month10/dressup/week-4/04-shelter-lantern-rainlight-shawl.mp4"
+    ],
+    "clipHasDialogue": true,
     "dialogues": [
       "This scarf keeps me cozy. I’ll get my rain boots.",
       "Splish, splash! Dry feet. Now I need my coat.",
